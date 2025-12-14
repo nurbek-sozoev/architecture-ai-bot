@@ -90,8 +90,8 @@
     "Gaffer Gamgee": "Gaffer Gammidge",
     "Galadhrim": "Golodrim",
     "Galadriel": "Golodrual",
-    "Gamling": "Gamlin",
-    "Gandalf": "Gandalph",
+    "Gamling": "Gomling",
+    "Gandalf": "Gundolph",
     "Gimli": "Ginlu",
     "Gilraen": "Gilrain",
     "Gladden Fields": "Gladden Meadows",
@@ -119,6 +119,7 @@
     "Helm Hammerhand": "Helm Hammerfist",
     "Helms Deep": "Helms Deepness",
     "Hobbit": "Hoppad",
+    "Hobbits": "Hoppads",
     "Hobbiton": "Hoppadtown",
     "Hollin": "Hollen",
     "Hornburg": "Hornfort",
@@ -279,5 +280,6 @@
     "Elf": "Elt",
     "Dwarves": "Dfarks",
     "Dwarf": "Dfark",
-    "Ent": "Angt"
+    "Ent": "Angt",
+    "Ents": "Angts"
 }

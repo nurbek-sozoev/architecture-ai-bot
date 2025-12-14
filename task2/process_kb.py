@@ -45,14 +45,26 @@ def main():
          print(f"Error: {RAW_DIR} not found.")
          return
 
+    filename_map = {}
+    for k, v in terms_map.items():
+        key_norm = k.lower().replace(" ", "_")
+        val_norm = v.lower().replace(" ", "_")
+        filename_map[key_norm] = val_norm
+
     files = os.listdir(RAW_DIR)
     count = 0
     for filename in files:
         if filename.startswith('.'): 
             continue
         
+        name_root, ext = os.path.splitext(filename)
+        if name_root in filename_map:
+            new_filename = filename_map[name_root] + ext
+        else:
+            new_filename = filename
+        
         src_path = os.path.join(RAW_DIR, filename)
-        dst_path = os.path.join(TARGET_DIR, filename)
+        dst_path = os.path.join(TARGET_DIR, new_filename)
         
         if os.path.isfile(src_path):
             process_file(src_path, dst_path, terms_map, pattern)
