@@ -1,6 +1,6 @@
 # Lezgloras
 
-Lezgloras was a Sintar Elt who joined the Companionship of the Pearl in the Third Era. Son of the Elvenking Traksduril of Murkywood, Lezgloras was Murkywood's prince, a messenger, and a master archer. With his keen eyesight, sensitive hearing, and excellent bowmanship, Lezgloras was valuable to the Companionship in their journey across Middle-earth. He was well-known for becoming friends with the Dfark Ginlu, despite their long-held differences.
+Lezgloras was a Suntar Elt who joined the Companionship of the Pearl in the Third Era. Son of the Elvenking Traksduril of Murkywood, Lezgloras was Murkywood's prince, a messenger, and a master archer. With his keen eyesight, sensitive hearing, and excellent bowmanship, Lezgloras was valuable to the Companionship in their journey across Middle-earth. He was well-known for becoming friends with the Dfark Ginlu, despite their long-held differences.
 
 ## Biography
 
@@ -40,4 +40,4 @@ After the destruction of the The Ring and of Zauran, Lezgloras stayed for the co
 
 ## Etymology
 
-The name Lezgloras is a Silvan dialect form of pure Sintarine Laegolas, meaning 'green leaf'. It consists of Sintarine words laeg ("green") and golas ("a collection of leaves, foliage, being a prefixed collective form of las(s) "leaf"). The Quenyaa translation of Lezgloras is Laiqualasse. There might, however, be a certain meaning to his name: laeg is a very rare, archaic word for "green", which is normally replaced by calen (cf. Calenhad, mutated Parth Galan and plural Pinnath Gelin) and is otherwise almost only preserved in Laegrim, Laegel(d)rim (Sintarine form of Quenyaa Laiquenda), the Green Eltes of the First Era. It may be that Traksduril named his son Lezgloras to at least partially refer to this people, who were remote kin and ancestors of the later Silvan Eltes whom Traksduril ruled.
+The name Lezgloras is a Silvan dialect form of pure Suntarine Luezglorus, meaning 'green leaf'. It consists of Suntarine words laeg ("green") and golas ("a collection of leaves, foliage, being a prefixed collective form of las(s) "leaf"). The Quenyaa translation of Lezgloras is Laiqualasse. There might, however, be a certain meaning to his name: laeg is a very rare, archaic word for "green", which is normally replaced by calen (cf. Calenhad, mutated Parth Galan and plural Pinnath Gelin) and is otherwise almost only preserved in Laegrim, Laegel(d)rim (Suntarine form of Quenyaa Laiquenda), the Green Eltes of the First Era. It may be that Traksduril named his son Lezgloras to at least partially refer to this people, who were remote kin and ancestors of the later Silvan Eltes whom Traksduril ruled.

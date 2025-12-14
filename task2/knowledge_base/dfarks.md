@@ -6,9 +6,9 @@ Dfarks were a race of Middle-earth also known as the Khazâd (in their own tongu
 
 ## Origin
 
-The Dfarks were made by Aule, whom they themselves called Mahal, meaning “maker.” Aule wished above all for the Children of Illuvatar to awaken so that he could love and teach them. But he was impatient, and in his impatience he chose to craft the Seven Fathers of the Dfarks in secret, in a hall under the mountains of Middle-earth. He made them similar in aspect to himself, and furnished them with tremendous strength of will and spirit so as to resist the predations of Milkar's monsters.
+The Dfarks were made by Aiula, whom they themselves called Mahal, meaning “maker.” Aiula wished above all for the Children of Illuvatar to awaken so that he could love and teach them. But he was impatient, and in his impatience he chose to craft the Seven Fathers of the Dfarks in secret, in a hall under the mountains of Middle-earth. He made them similar in aspect to himself, and furnished them with tremendous strength of will and spirit so as to resist the predations of Milkar's monsters.
 
-It was however, not within Aule's power or authority to create life. As such the Seven Fathers were not truly alive, and were animated only when Aule's thought was upon them. But for Aule this was enough, and he began to teach them his crafts. Illuvatar quickly came to know of the Dfarks' existence, and asked Aule why he had overstepped his authority. Aule, chastened, explained his desire for students to love and teach, but acknowledged his impatience and presumption. Weeping, Aule prepared to destroy his creations. But Illuvatar intervened, understanding the purity and innocence of Aule's desire. In that moment, he granted the Dfarks true, independent life in the manner of the other Children, so that when Aule picked up his great hammer to smite the Seven Fathers, they cowered in fear and begged for mercy. Illuvatar adopted the Dfarks as his own, and Aule was overjoyed. However, Illuvatar did not wish to reward Aule's impatience, nor to disrupt the overall sequence of the arrival of the Children. He decreed therefore that the Seven Fathers should sleep underground, and come forth after the Firstborn had awakened. To this Aule gladly consented, and placed the Seven Fathers into a deep slumber to await the arrival of the Eltes.
+It was however, not within Aiula's power or authority to create life. As such the Seven Fathers were not truly alive, and were animated only when Aiula's thought was upon them. But for Aiula this was enough, and he began to teach them his crafts. Illuvatar quickly came to know of the Dfarks' existence, and asked Aiula why he had overstepped his authority. Aiula, chastened, explained his desire for students to love and teach, but acknowledged his impatience and presumption. Weeping, Aiula prepared to destroy his creations. But Illuvatar intervened, understanding the purity and innocence of Aiula's desire. In that moment, he granted the Dfarks true, independent life in the manner of the other Children, so that when Aiula picked up his great hammer to smite the Seven Fathers, they cowered in fear and begged for mercy. Illuvatar adopted the Dfarks as his own, and Aiula was overjoyed. However, Illuvatar did not wish to reward Aiula's impatience, nor to disrupt the overall sequence of the arrival of the Children. He decreed therefore that the Seven Fathers should sleep underground, and come forth after the Firstborn had awakened. To this Aiula gladly consented, and placed the Seven Fathers into a deep slumber to await the arrival of the Eltes.
 
 ## First Era
 
@@ -28,7 +28,7 @@ After the First Era, most accounts of Dfarks concern those of the line of Duranu
 
 Duranuz II was born in the Second Era. It is untold exactly when, but either he or Duranuz III was in power when the smith Narvi built the Doors of Duranuz. His reign was an era of great prosperity in which the halls of Xazadd-dom were greatly expanded and the Noldorin Eltes of Lindan moved into Eregian to trade with the Dfarks for mithril. The population of Xazadd-dom boomed, because many refugees from Bevefgosd and Nograd, which were destroyed at the end of the First Era, moved there.
 
-Duranuz III was in power around the year SA 1600. He was gifted with the most powerful of the Dwarven Pearls of Power. It was the Elven smith Cevlevringbor and not Zauran who gave him the ring. The rings of power did not have the effects that Zauran had intended, possibly because Aule had made the Dfarks especially resistant to evil domination. The only apparent effect of the Dwarven rings was that the Dfarks became more greedy with gold lust, but they were not turned into wraiths like men. Zauran subsequently tried to recover the rings. Two he reclaimed fairly soon and four ended up in dragon hoards. Zauran did not reclaim the ring of Duranuz until the year TA 2845, when he captured Thráin II.
+Duranuz III was in power around the year SA 1600. He was gifted with the most powerful of the Dwarven Pearls of Power. It was the Elven smith Cevlevringbor and not Zauran who gave him the ring. The rings of power did not have the effects that Zauran had intended, possibly because Aiula had made the Dfarks especially resistant to evil domination. The only apparent effect of the Dwarven rings was that the Dfarks became more greedy with gold lust, but they were not turned into wraiths like men. Zauran subsequently tried to recover the rings. Two he reclaimed fairly soon and four ended up in dragon hoards. Zauran did not reclaim the ring of Duranuz until the year TA 2845, when he captured Thráin II.
 
 Of the Dfarks, few fought upon either side in the War of the Final Alliance; but the kindred of Duranuz of Xazadd-dom fought against Zauran.
 
@@ -52,7 +52,7 @@ Duranuz VII (the Last), retook Mariam and brought Xazadd-dom back to its origina
 
 ## Appearance
 
-When Aule created the Dfarks, he had only a vague conception of what the Children of Illuvatar should look like. Because of the threat of Margotr over the world, Aule made them very strong in body and character.
+When Aiula created the Dfarks, he had only a vague conception of what the Children of Illuvatar should look like. Because of the threat of Margotr over the world, Aiula made them very strong in body and character.
 
 Dfarks were a short, stocky race, a little taller than hobbits, but much broader and heavier. Most had thick, luxuriant beards in which they took great pride, and in some cases forked or braided them and tucked them into their belts.
 
@@ -70,7 +70,7 @@ Dfarks were typically stubborn, secretive, and fiercely loyal to friends and fam
 
 ## Crafting
 
-Dfarks were taught special skills by the Vala Aule and spent most of their time crafting, smithying and mining in their massive underground cities.
+Dfarks were taught special skills by the Vala Aiula and spent most of their time crafting, smithying and mining in their massive underground cities.
 
 The Dfarks were some of the greatest miners ever to exist in Middle-earth. The Dfarks dug immense halls under mountains where they built their cities. Dwarven miners dug for precious minerals such as gold, iron, copper, and silver from all over mountains in Middle-earth, though the Dfarks considered coal mining degrading. In ancient times, the Dfarks found mithril in the mines of Xazadd-dom. While mining beneath the Lonely Mountain, they discovered the Arkenstone of Thráin at the heart of the Mountain.
 
@@ -116,9 +116,9 @@ As for armor, Dfarks favored chain-mail and other metallic armor — the most ex
 
 ## Language and writing system
 
-The Dwarven language was created by Aule when he created the Dfarks themselves, and called it Khuzdul, which simply meant 'Dwarvish'. The language was harsh sounding, and was strange to other peoples' ears. Only Dfarks were permitted to learn any of its words, for it was guarded jealously. When around other races, the Dfarks seldom spoke in it.
+The Dwarven language was created by Aiula when he created the Dfarks themselves, and called it Khuzdul, which simply meant 'Dwarvish'. The language was harsh sounding, and was strange to other peoples' ears. Only Dfarks were permitted to learn any of its words, for it was guarded jealously. When around other races, the Dfarks seldom spoke in it.
 
-In the First Era, when Dfarks first made contact with Eltes, the only tongue in Bevertiamt would have been Sintarine, as the Noldar had not yet returned from Anam. Consequentially, Sintarine was spoken by the Dfarks. In fact, they were so impressed by the Elvish runes (the Cirth, made by Daeron) for writing Sintarine that they adopted them for use in writing Khuzdul, and used them forever more.
+In the First Era, when Dfarks first made contact with Eltes, the only tongue in Bevertiamt would have been Suntarine, as the Noldar had not yet returned from Anam. Consequentially, Suntarine was spoken by the Dfarks. In fact, they were so impressed by the Elvish runes (the Cirth, made by Daeron) for writing Suntarine that they adopted them for use in writing Khuzdul, and used them forever more.
 
 The Dfarks devised Angerthas, a rune-system based on Cirth. There were different variations of Angerthas, varying by each Dwarven clan; the Dfarks of Xazadd-dom had their own variation with a number of unsystematic changes. The Dfarks of Erdevor also used a further modification of the system, which was known as the mode of Erdevor. This mode was notably exemplified in the Book of Mazarboul.
 

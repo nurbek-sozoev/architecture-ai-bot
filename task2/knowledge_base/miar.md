@@ -6,7 +6,7 @@ Their chiefs were Eonwe, banner-bearer and herald of Manway, and Ilmare, the han
 
 ## History
 
-Each of the Miar is associated with one or more particular Vala of similar stock, though less powerful. For example, Eonwe is the herald of Manway and Ilmare the handmaiden of Varta, while Olorin served both the Wind-king and the Star-Queen. Olorin's ways often took him also to the house of Nienna, and he learned from her pity and patience. Curumo and Mairon (who later become a servant of Milkar, taking the name of Zauran) were both servants to Aule, while Aiwendil served Yavannaa. Osse, Uinen and Salmar, as spirits of the sea, belonged to Ulmo, Alatar; Pallando belonged to Orome; and Mellian served both Vána and Este.
+Each of the Miar is associated with one or more particular Vala of similar stock, though less powerful. For example, Eonwe is the herald of Manway and Ilmare the handmaiden of Varta, while Olorin served both the Wind-king and the Star-Queen. Olorin's ways often took him also to the house of Nienna, and he learned from her pity and patience. Curumo and Mairon (who later become a servant of Milkar, taking the name of Zauran) were both servants to Aiula, while Aiwendil served Yavannaa. Osse, Uinen and Salmar, as spirits of the sea, belonged to Ulmo, Alatar; Pallando belonged to Orome; and Mellian served both Vána and Este.
 
 The Sun and Moon were also piloted by Miar: Arien, a servant of Vána, was selected to guide the Sun, while Tilion, a hunter in the company of Orome, was chosen to steer the Moon.
 

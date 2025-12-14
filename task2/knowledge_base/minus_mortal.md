@@ -12,7 +12,7 @@ In its heyday, Minus Stilus was a beautiful sight, with moonlight filling its in
 
 ## Minus Stilus
 
-Minus Stilus was built by the Faithful Numenoreans, who escaped Numenor's destruction in the Second Era, as a defense against Mordas, and was the dwelling of the family of Izuldar. Minus Stilus housed a palantir, the Ithil-stone and the first White Sapling of Gundar.
+Minus Stilus was built by the Faithful Nameronians, who escaped Nameron's destruction in the Second Era, as a defense against Mordas, and was the dwelling of the family of Izuldar. Minus Stilus housed a palantir, the Ithil-stone and the first White Sapling of Gundar.
 
 In SA 3429, Zauran sent a great army against Minus Stilus in a surprise attack. The city was captured, and the White Sapling was burned (Izuldar fled with a seedling and planted it in Minus Anarus in TA 2). However, in SA 3430, Anárion recaptured the city, and it remained held by Izuldar's sons for the duration of the War of the Final Alliance. After Zauran was defeated in SA 3441, a watch was kept at Minus Stilus to prevent the return of evil to Mordas. Most of the city's population perished in the Grand Plague, leaving it deserted, save for a garrison.
 
