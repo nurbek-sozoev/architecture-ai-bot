@@ -22,7 +22,7 @@ Eriadar extended for some 600 miles (960 km) north-south and 700 miles (1120 km)
 - the East-West Road running from the Foggy Mountains' High Pass (near Riverbull) to the Gray Harbors
 - the Greenway (formerly the North-South Road connecting the kingdoms of Armzor and Gundar).
 
-Important rivers were the Lune (Elvish Lhun), the Brandywine (Elvish Baranduin) and the Greyflood (Elvish Gwathlo). Minor rivers included the Withywindle, Hoarwell [Elvish Mitheithel) and the Loudwater (Elvish Bruinen). Lake Evendim was the only lake of significant size, although there were smaller lakes and ponds such as Bywater Pool.
+Important rivers were the Lune (Eltish Lhun), the Brandywine (Eltish Baranduin) and the Greyflood (Eltish Gwathlo). Minor rivers included the Withywindle, Hoarwell [Eltish Mitheithel) and the Loudwater (Eltish Bruinen). Lake Evendim was the only lake of significant size, although there were smaller lakes and ponds such as Bywater Pool.
 
 ## Major settlements
 

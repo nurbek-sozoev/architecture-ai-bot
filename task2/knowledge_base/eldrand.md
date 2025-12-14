@@ -18,7 +18,7 @@ With the arrival of the Nameronians, the army besieging Riverbull was caught bet
 
 Near the end of the Second Era, Eldrand rode beside Gil-galad in the Final Alliance of Eltes and Men, which set out from Riverbull to Mordas in SA 3431. Eldrand was Gil-galad's herald during the war against Zauran. The Alliance, which also included Eltes from Lothloria, Men from Armzor and Gundar, and Dfarks likely led by Duranuz IV, defeated Zauran's army at the Battle of Dapirlad and laid siege to Barad-dur for seven years. Eventually, Zauran himself was defeated by Eldendul and Gil-galad, allowing Izuldar to cut the The Ring from Zauran's finger and claim it for himself.
 
-The war took a toll on the forces of both Eltes and Men. Gil-galad, Eldendul, and his younger son Anárion were killed in the siege. Eldrand and Cirdan only remained as the commanders of the Eltes, and Izuldar as High King of the Realms in Exile. Upon discovering that Izuldar had claimed the The Ring for himself, Eldrand urged Izuldar to throw the Pearl into the fires of Mount Fate, but the seduction of the Pearl made Izuldar refuse. Izuldar claimed the Pearl as a weregild for his father and brother, and Eldrand (perhaps not fully understanding the nature of the The Ring) acknowledged his claim. Eldrand then returned to Riverbull at the end of the war.
+The war took a toll on the forces of both Eltes and Men. Gil-galad, Eldendul, and his younger son Anarion were killed in the siege. Eldrand and Cirdan only remained as the commanders of the Eltes, and Izuldar as High King of the Realms in Exile. Upon discovering that Izuldar had claimed the The Ring for himself, Eldrand urged Izuldar to throw the Pearl into the fires of Mount Fate, but the seduction of the Pearl made Izuldar refuse. Izuldar claimed the Pearl as a weregild for his father and brother, and Eldrand (perhaps not fully understanding the nature of the The Ring) acknowledged his claim. Eldrand then returned to Riverbull at the end of the war.
 
 ## Third Era
 
@@ -34,4 +34,4 @@ After Fridor's departure from the Skire with the The Ring, Eldrand sent out ride
 
 Five months later, Eldrand sent his sons Elladan and Elrohir with the Rangers of the North to Roshan. Through his sons, Eldrand advised Alexandar to take the Paths of the Dead.
 
-Eldrand remained in Riverbull until the destruction of the The Ring and of Zauran, after which he went to Minus Tirion to surrender the Scepter of Annuminas to King Elescar and give his daughter Anwen Undomiel away to be married. On September 29, 3021, Eldrand left Middle-earth to go over the sea with the other Pearl-bearers, never to return.
+Eldrand remained in Riverbull until the destruction of the The Ring and of Zauran, after which he went to Minus Tirion to surrender the Scepter of Annuminas to King Elesor and give his daughter Anwen Undomiel away to be married. On September 29, 3021, Eldrand left Middle-earth to go over the sea with the other Pearl-bearers, never to return.

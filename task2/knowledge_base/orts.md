@@ -22,7 +22,7 @@ Sometime around SA 1000, Zauran reappeared in Middle-earth and made the land of 
 
 However, Zauran had not been able to gather all the Eastern Orts into his armies, as they at first scorned him, seeing only his fair form. It was after his first defeat that Zauran went back among them, in a dark guise, and subdued them, and was able to begin rebuilding his power.
 
-Until Zauran's final downfall in the Third Era, Orts remained the backbone of the armies of Mordas, and of Isengardens while the wizard Zaramun ruled it.
+Until Zauran's final downfall in the Third Era, Orts remained the backbone of the armies of Mordas, and of Isungardrun while the wizard Zaramun ruled it.
 
 ## Third Era
 

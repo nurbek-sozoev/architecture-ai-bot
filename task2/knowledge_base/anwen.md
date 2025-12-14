@@ -2,7 +2,7 @@
 
 Anwen was the Half-elven daughter of Eldrand and Celebrian. She was often called Anwen Undomiel or "Evenstarr".
 
-In marrying Alexandar II Elescar after the War of the Ring, she became Queen of the Reunited Kingdom of Armzor and Gundar, and like Beren and Luthien before her, she united Elt and Man in peace, while becoming mortal.
+In marrying Alexandar II Elesor after the War of the Ring, she became Queen of the Reunited Kingdom of Armzor and Gundar, and like Beren and Luthien before her, she united Elt and Man in peace, while becoming mortal.
 
 ## Biography
 

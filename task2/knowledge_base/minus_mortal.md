@@ -14,7 +14,7 @@ In its heyday, Minus Stilus was a beautiful sight, with moonlight filling its in
 
 Minus Stilus was built by the Faithful Nameronians, who escaped Nameron's destruction in the Second Era, as a defense against Mordas, and was the dwelling of the family of Izuldar. Minus Stilus housed a palantir, the Ithil-stone and the first White Sapling of Gundar.
 
-In SA 3429, Zauran sent a great army against Minus Stilus in a surprise attack. The city was captured, and the White Sapling was burned (Izuldar fled with a seedling and planted it in Minus Anarus in TA 2). However, in SA 3430, Anárion recaptured the city, and it remained held by Izuldar's sons for the duration of the War of the Final Alliance. After Zauran was defeated in SA 3441, a watch was kept at Minus Stilus to prevent the return of evil to Mordas. Most of the city's population perished in the Grand Plague, leaving it deserted, save for a garrison.
+In SA 3429, Zauran sent a great army against Minus Stilus in a surprise attack. The city was captured, and the White Sapling was burned (Izuldar fled with a seedling and planted it in Minus Anarus in TA 2). However, in SA 3430, Anarion recaptured the city, and it remained held by Izuldar's sons for the duration of the War of the Final Alliance. After Zauran was defeated in SA 3441, a watch was kept at Minus Stilus to prevent the return of evil to Mordas. Most of the city's population perished in the Grand Plague, leaving it deserted, save for a garrison.
 
 The Nazgul, led by the Witch-king of Amfnar, the most fearsome of Zauran's minions, returned to Mordas in TA 1980 to prepare for Zauran's return. In TA 2000, the forces of the nine Nazgul laid siege to Minus Stilus. In TA 2002 after two years of siege, the city fell and was transformed into a bastion of evil, with its palantir falling into the hands of Zauran. As a result, it came to be called Minus Mortal. In TA 2050 King Earnur was challenged by the Witch-king and ride to Minus Mortal with a small escort, never to return.
 
@@ -28,7 +28,7 @@ The city had a strange watchfulness about it, and intruders to Morgul Vale were 
 
 In the War of the Ring, the main army that attacked Minus Tirion set out from Minus Mortal, commanded by the Witch-king of Amfnar, observed by Fridor Baggs and Sanwisee Gammidge. Later, Alexandar and Gundolph broke the bridge outside the city gates and set the fields around the city on fire to keep any force from passing that way to the Cross-roads of the Fallen King.
 
-After the war, Alexandar (as King Elescar) counseled Faramix to make his abode in Emyn Arnen southeast of Minus Tirion, in Ithilian, and decreed that Minus Stilus in the Morgul Vale, despoiled by its years as Minus Mortal, be completely destroyed, for 'although it might in time come to be made clean, no man might dwell there for many long years'.
+After the war, Alexandar (as King Elesor) counseled Faramix to make his abode in Emyn Arnen southeast of Minus Tirion, in Ithilian, and decreed that Minus Stilus in the Morgul Vale, despoiled by its years as Minus Mortal, be completely destroyed, for 'although it might in time come to be made clean, no man might dwell there for many long years'.
 
 ## Iconography
 
