@@ -1,3 +1,0 @@
-Model: sentence-transformers/all-MiniLM-L6-v2
-Chunks: 646
-Generation Time: 6.06s

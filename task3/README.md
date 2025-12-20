@@ -1,22 +1,24 @@
-# Задание 3
+# Task 3
 
-## Зависимости
+### Модель
 
-- Embeddings Model `sentence-transformers/all-MiniLM-L6-v2`
-  - Размерность: 384
-- Vector Database `ChromaDB` в папке `chroma_db`
-- Text Splitter `RecursiveCharacterTextSplitter`
-  - Chunk size: 1000
-  - Chunk overlap: 200
+sentence-transformers/all-MiniLM-L6-v2
 
-## Описние файлов
+## Количество чанков
 
-- `build_index.py` - Скрипт для создания индекса
-- `chroma_db/` - Директория с файлами индекса (sqlite3 + bin)
-- `requirements.txt` - Необходимые библиотеки
+646
+
+## Время генерации
+
+6.11s
 
 ## Как запустить
 
+Убедитесь что вы находитесь в корневом окружении проекта. Установите зависимости из файла `requirements.txt` в корне репозитория:
+
 ```bash
-python build_index.py
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r ../requirements.txt
+python3 task3/build_index.py
 ```

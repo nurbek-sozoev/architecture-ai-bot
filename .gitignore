@@ -210,3 +210,5 @@ __marimo__/
 
 *.bin
 *.sqlite3
+
+index_info.txt
