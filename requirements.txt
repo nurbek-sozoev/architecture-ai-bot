@@ -1,0 +1,14 @@
+beautifulsoup4
+cloudscraper
+faiss-cpu
+Faker
+pip
+setuptools
+langchain
+langchain-community
+langchain-huggingface
+langchain-chroma
+langchain-ollama
+chromadb
+sentence-transformers
+python-dotenv
